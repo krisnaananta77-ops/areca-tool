@@ -1,4 +1,4 @@
-# areca-tool
+# One Vendor, Many Hospitals: interactive companion (areca-tool)
 
 Interactive check for the ARECA Case Competition 2026 paper "One Vendor, Many Hospitals" (Reserve at Discovery, Sections 4 to 7).
 At the default settings it reproduces every paper number listed in `pipeline/golden.json` (56 checks plus 11 for Table 2).
