@@ -1,0 +1,13 @@
+basis,eligibility,uplift_pct,risk_limit_M,net_VaR99_no_cover_M,per attack: best,annual aggregate: best,any: best,per attack: cost_M,per attack: price_M,per attack: net_VaR99_M,per attack: se_M,per attack: cost per hospital,annual aggregate: cost_M,annual aggregate: price_M,annual aggregate: net_VaR99_M,annual aggregate: se_M,annual aggregate: cost per hospital,any: cost_M,any: price_M,any: net_VaR99_M,any: se_M,any: cost per hospital
+$2M per claim,0.004,18,8.75288,2.81582,no cover needed,no cover needed,no cover needed,,,,,,,,,,,,,,,
+$2M per claim,0.004,36,8.75288,5.1318,no cover needed,no cover needed,no cover needed,,,,,,,,,,,,,,,
+$2M per claim,0.02,18,8.75288,7.42456,no cover needed,no cover needed,no cover needed,,,,,,,,,,,,,,,
+$2M per claim,0.02,36,8.75288,13.9594,per attack $10M xs $5M,annual aggregate $10M xs $7.5M,annual aggregate $10M xs $7.5M,0.35921,0.571656,7.71641,0.0966021,719.86,0.307868,0.458254,7.5,0,616.97,0.307868,0.458254,7.5,0,616.97
+$2M per claim,0.25,18,8.75288,23.7716,none inside limit,annual aggregate $20M xs $7.5M,annual aggregate $20M xs $7.5M,,,,,,0.987525,2.44743,7.5,0,1979.01,0.987525,2.44743,7.5,0,1979.01
+$2M per claim,0.25,36,8.75288,45.3464,none inside limit,annual aggregate $50M xs $7.5M,annual aggregate $50M xs $7.5M,,,,,,2.52634,8.62499,7.5,0,5062.81,2.52634,8.62499,7.5,0,5062.81
+$5M retained,0.004,18,17.0183,5,no cover needed,no cover needed,no cover needed,,,,,,,,,,,,,,,
+$5M retained,0.004,36,17.0183,7.29082,no cover needed,no cover needed,no cover needed,,,,,,,,,,,,,,,
+$5M retained,0.02,18,17.0183,10.9726,no cover needed,no cover needed,no cover needed,,,,,,,,,,,,,,,
+$5M retained,0.02,36,17.0183,19.7851,per attack $5M xs $15M,annual aggregate $5M xs $17M,annual aggregate $5M xs $17M,0.151763,0.208808,16.5432,0.210273,304.134,0.144955,0.197426,17,0,290.492,0.144955,0.197426,17,0,290.492
+$5M retained,0.25,18,17.0183,33.9864,per attack $15M xs $2.5M,annual aggregate $20M xs $17M,annual aggregate $20M xs $17M,1.46056,5.10409,14.8541,0.132593,2926.98,0.856833,1.62439,17,0,1717.1,0.856833,1.62439,17,0,1717.1
+$5M retained,0.25,36,17.0183,62.8577,per attack $100M xs $2.5M,annual aggregate $50M xs $17M,annual aggregate $50M xs $17M,3.43102,13.0667,16.8011,0.0496099,6875.79,2.82022,7.66845,17,0,5651.75,2.82022,7.66845,17,0,5651.75

@@ -1,0 +1,7 @@
+curve,case,hospital_days,cost_per_day,expected_all_claims,covered_share,filed_at_year_end,not_filed_share_of_covered,ibnr
+Milliman hospitals,discovered evenly through the year,1000,740.607,740607,0.955535,0.402692,0.578569,409439
+Milliman hospitals,discovered 6 months before year-end,1000,740.607,740607,0.9559,0.41742,0.563323,398802
+Milliman hospitals,discovered 0.5 months before year-end,1000,740.607,740607,0.9439,0.221755,0.765065,534825
+Florida hospitals,discovered evenly through the year,1000,740.607,740607,0.986219,0.493198,0.499911,365135
+Florida hospitals,discovered 6 months before year-end,1000,740.607,740607,0.98643,0.51168,0.481281,351603
+Florida hospitals,discovered 0.5 months before year-end,1000,740.607,740607,0.980395,0.255195,0.739702,537088

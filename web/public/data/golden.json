@@ -1,0 +1,551 @@
+{
+ "paper": "ARECA_Write_Up (LaTeX build of 12 Dec 2026), Sections 4-7",
+ "note": "Values as printed in the paper. 'computed' is the key in golden_computed.json written by reference_calc.py. tol is the rounding tolerance. Table 2 M0 and Independent values come from task9 and are listed under task9_checks.",
+ "checks": [
+  {
+   "id": "premium_e2_c118",
+   "paper": 5152,
+   "computed": "e0.02/premium_c118",
+   "tol": 0.5,
+   "where": "Fig 2; Sec 4.1, 4.4, 7",
+   "scale": 1
+  },
+  {
+   "id": "fig2_kept",
+   "paper": 1521,
+   "computed": "e0.02/parts_c118/kept",
+   "tol": 0.5,
+   "where": "Fig 2",
+   "scale": 1
+  },
+  {
+   "id": "fig2_perclaim_expected",
+   "paper": 703,
+   "computed": "e0.02/parts_c118/pc_exp",
+   "tol": 0.5,
+   "where": "Fig 2",
+   "scale": 1
+  },
+  {
+   "id": "fig2_perclaim_margin",
+   "paper": 1466,
+   "computed": "e0.02/parts_c118/pc_margin",
+   "tol": 0.5,
+   "where": "Fig 2",
+   "scale": 1
+  },
+  {
+   "id": "fig2_aggregate_cover",
+   "paper": 174,
+   "computed": "e0.02/parts_c118/agg",
+   "tol": 0.5,
+   "where": "Fig 2",
+   "scale": 1
+  },
+  {
+   "id": "fig2_expenses",
+   "paper": 1288,
+   "computed": "e0.02/parts_c118/expenses",
+   "tol": 0.5,
+   "where": "Fig 2",
+   "scale": 1
+  },
+  {
+   "id": "expected_gross_per_hosp_e2",
+   "paper": 2252,
+   "computed": "e0.02/exp_gross_per_hosp_c118",
+   "tol": 0.5,
+   "where": "Fig 2; Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "premium_e04_c118",
+   "paper": 1542,
+   "computed": "e0.004/premium_c118",
+   "tol": 0.5,
+   "where": "Sec 4.4 Data limitations",
+   "scale": 1
+  },
+  {
+   "id": "premium_e25_c118",
+   "paper": 43680,
+   "computed": "e0.25/premium_c118",
+   "tol": 0.5,
+   "where": "Sec 4.4 Data limitations",
+   "scale": 1
+  },
+  {
+   "id": "table2_m2_no_claim_share",
+   "paper": 0.54,
+   "computed": "e0.02/no_claim_share",
+   "tol": 0.005,
+   "where": "Table 2",
+   "scale": 1
+  },
+  {
+   "id": "table2_m2_var99",
+   "paper": 21.2,
+   "computed": "e0.02/var99_ret_c136",
+   "tol": 0.05,
+   "where": "Table 2; Table 3 row None; Sec 4.3",
+   "scale": 1
+  },
+  {
+   "id": "table2_m2_tvar99",
+   "paper": 33.2,
+   "computed": "e0.02/tvar99_ret_c136",
+   "tol": 0.05,
+   "where": "Table 2; Table 3 row None",
+   "scale": 1
+  },
+  {
+   "id": "table3_none_margin",
+   "paper": 0,
+   "computed": "table3_e002_c136/none/margin",
+   "tol": 0.0005,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_none_var99",
+   "paper": 21.2,
+   "computed": "table3_e002_c136/none/var99",
+   "tol": 0.05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_none_tvar99",
+   "paper": 33.2,
+   "computed": "table3_e002_c136/none/tvar99",
+   "tol": 0.05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_none_over",
+   "paper": 0.0131,
+   "computed": "table3_e002_c136/none/over",
+   "tol": 5e-05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_5xs17_margin",
+   "paper": 0.157,
+   "computed": "table3_e002_c136/5xs17/margin",
+   "tol": 0.0005,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_5xs17_var99",
+   "paper": 17.0,
+   "computed": "table3_e002_c136/5xs17/var99",
+   "tol": 0.05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_5xs17_tvar99",
+   "paper": 28.3,
+   "computed": "table3_e002_c136/5xs17/tvar99",
+   "tol": 0.05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_5xs17_over",
+   "paper": 0.0076,
+   "computed": "table3_e002_c136/5xs17/over",
+   "tol": 5e-05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_10xs17_margin",
+   "paper": 0.266,
+   "computed": "table3_e002_c136/10xs17/margin",
+   "tol": 0.0005,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_10xs17_var99",
+   "paper": 17.0,
+   "computed": "table3_e002_c136/10xs17/var99",
+   "tol": 0.05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_10xs17_tvar99",
+   "paper": 24.7,
+   "computed": "table3_e002_c136/10xs17/tvar99",
+   "tol": 0.05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_10xs17_over",
+   "paper": 0.0047,
+   "computed": "table3_e002_c136/10xs17/over",
+   "tol": 5e-05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_20xs17_margin",
+   "paper": 0.409,
+   "computed": "table3_e002_c136/20xs17/margin",
+   "tol": 0.0005,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_20xs17_var99",
+   "paper": 17.0,
+   "computed": "table3_e002_c136/20xs17/var99",
+   "tol": 0.05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_20xs17_tvar99",
+   "paper": 20.9,
+   "computed": "table3_e002_c136/20xs17/tvar99",
+   "tol": 0.05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "table3_20xs17_over",
+   "paper": 0.0022,
+   "computed": "table3_e002_c136/20xs17/over",
+   "tol": 5e-05,
+   "where": "Table 3",
+   "scale": 1
+  },
+  {
+   "id": "var995_5xs17",
+   "paper": 23.0,
+   "computed": "table3_e002_c136/5xs17/var995",
+   "tol": 0.05,
+   "where": "Sec 4.3",
+   "scale": 1
+  },
+  {
+   "id": "var995_10xs17",
+   "paper": 18.0,
+   "computed": "table3_e002_c136/10xs17/var995",
+   "tol": 0.05,
+   "where": "Sec 4.3",
+   "scale": 1
+  },
+  {
+   "id": "cover_price_c136",
+   "paper": 0.22,
+   "computed": "table3_e002_c136/5xs17/price",
+   "tol": 0.005,
+   "where": "Sec 4.3",
+   "scale": 1
+  },
+  {
+   "id": "cover_pays_1_in",
+   "paper": 63,
+   "computed": "table3_e002_c136/5xs17/pays_1_in",
+   "tol": 0.5,
+   "where": "Sec 4.3",
+   "scale": 1
+  },
+  {
+   "id": "capital_freed",
+   "paper": 4.2,
+   "computed": "capital/freed_M",
+   "tol": 0.05,
+   "where": "Sec 4.3",
+   "scale": 1
+  },
+  {
+   "id": "capital_worth_6pct",
+   "paper": 0.25,
+   "computed": "capital/worth_M_at_6pct",
+   "tol": 0.005,
+   "where": "Sec 4.3",
+   "scale": 1
+  },
+  {
+   "id": "margin_share_of_premium",
+   "paper": 0.06,
+   "computed": "capital/margin_share_of_premium",
+   "tol": 0.005,
+   "where": "Sec 4.3",
+   "scale": 1
+  },
+  {
+   "id": "lambda_c118",
+   "paper": 0.00265,
+   "computed": "reserve/lambda_c118",
+   "tol": 5e-06,
+   "where": "Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "cost_per_day_c118",
+   "paper": 741,
+   "computed": "reserve/cost_per_day_c118",
+   "tol": 0.5,
+   "where": "Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "kappa_avg",
+   "paper": 0.956,
+   "computed": "reserve/kappa",
+   "tol": 0.0005,
+   "where": "Sec 4.1 (Eq. 24 text, worked example)",
+   "scale": 1
+  },
+  {
+   "id": "G_yearend",
+   "paper": 0.403,
+   "computed": "reserve/G_yearend",
+   "tol": 0.0005,
+   "where": "Sec 4.1 worked example",
+   "scale": 1
+  },
+  {
+   "id": "ibnr_example",
+   "paper": 0.41,
+   "computed": "reserve/ibnr_1000_days",
+   "tol": 0.005,
+   "where": "Sec 4.1 worked example",
+   "scale": 1e-06
+  },
+  {
+   "id": "ibnr_example_c111",
+   "paper": 0.25,
+   "computed": "reserve/ibnr_c111",
+   "tol": 0.005,
+   "where": "Sec 4.1 worked example",
+   "scale": 1e-06
+  },
+  {
+   "id": "ibnr_example_c125",
+   "paper": 0.57,
+   "computed": "reserve/ibnr_c125",
+   "tol": 0.005,
+   "where": "Sec 4.1 worked example",
+   "scale": 1e-06
+  },
+  {
+   "id": "breakeven_days",
+   "paper": 377,
+   "computed": "reserve/breakeven_days",
+   "tol": 0.5,
+   "where": "Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "m0_reserve",
+   "paper": 0.15,
+   "computed": "reserve/m0_reserve",
+   "tol": 0.005,
+   "where": "Sec 4.1; Fig 4",
+   "scale": 1e-06
+  },
+  {
+   "id": "runoff_ibnr_share_ye1",
+   "paper": 0.58,
+   "computed": "runoff/ibnr_share_ye1",
+   "tol": 0.005,
+   "where": "Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "runoff_rbns_peak",
+   "paper": 0.78,
+   "computed": "runoff/rbns_peak_M",
+   "tol": 0.005,
+   "where": "Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "runoff_rbns_peak_ye",
+   "paper": 3,
+   "computed": "runoff/rbns_peak_ye",
+   "tol": 0,
+   "where": "Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "runoff_ibnr_zero_ye",
+   "paper": 4,
+   "computed": "runoff/ibnr_zero_from_ye",
+   "tol": 0,
+   "where": "Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "attacks_below_breakeven",
+   "paper": 0.69,
+   "computed": "attacks_e002/share_attacks_below_breakeven",
+   "tol": 0.005,
+   "where": "Fig 4; Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "days_below_breakeven",
+   "paper": 0.05,
+   "computed": "attacks_e002/share_days_below_breakeven",
+   "tol": 0.005,
+   "where": "Fig 4; Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "ibnr_median_attack",
+   "paper": 0.04,
+   "computed": "attacks_e002/ibnr_median_M",
+   "tol": 0.005,
+   "where": "Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "ibnr_mean_attack",
+   "paper": 0.41,
+   "computed": "attacks_e002/ibnr_mean_M",
+   "tol": 0.005,
+   "where": "Sec 4.1",
+   "scale": 1
+  },
+  {
+   "id": "ibnr_single_milliman_6m",
+   "paper": 398802,
+   "computed": "reserve_single/milliman_6m",
+   "tol": 2,
+   "where": "task5_worked_example.csv row 2 (discovered 6 months before year-end, valued at year-end)",
+   "scale": 1
+  },
+  {
+   "id": "ibnr_single_milliman_05m",
+   "paper": 534825,
+   "computed": "reserve_single/milliman_05m",
+   "tol": 2,
+   "where": "task5_worked_example.csv row 3",
+   "scale": 1
+  },
+  {
+   "id": "ibnr_single_florida_6m",
+   "paper": 351603,
+   "computed": "reserve_single/florida_6m",
+   "tol": 2,
+   "where": "task5_worked_example.csv row 5",
+   "scale": 1
+  },
+  {
+   "id": "ibnr_after_window_is_zero",
+   "paper": 0,
+   "computed": "reserve_single/after_window",
+   "tol": 2,
+   "where": "Eq. 24: IBNR is zero after the window closes",
+   "scale": 1
+  }
+ ],
+ "task9_checks": [
+  {
+   "id": "m0_premium",
+   "paper": 2897,
+   "where": "Table 2",
+   "task9_field": "premium (model M0, e=0.02)",
+   "tol": 0.5,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "indep_premium",
+   "paper": 4781,
+   "where": "Table 2",
+   "task9_field": "premium (Independent)",
+   "tol": 0.5,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "m2_premium",
+   "paper": 5152,
+   "where": "Table 2",
+   "task9_field": "premium (M2)",
+   "tol": 0.5,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "m0_no_claim",
+   "paper": 0.12,
+   "where": "Table 2",
+   "task9_field": "prob_no_loss (M0)",
+   "tol": 0.005,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "indep_no_claim",
+   "paper": 0.02,
+   "where": "Table 2",
+   "task9_field": "prob_no_loss (Independent)",
+   "tol": 0.005,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "m0_var99",
+   "paper": 5.1,
+   "where": "Table 2",
+   "task9_field": "ret_v99_36 (M0)",
+   "tol": 0.05,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "indep_var99",
+   "paper": 8.8,
+   "where": "Table 2",
+   "task9_field": "ret_v99_36 (Independent)",
+   "tol": 0.05,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "m0_tvar99",
+   "paper": 5.8,
+   "where": "Table 2",
+   "task9_field": "ret_t99_36 (M0)",
+   "tol": 0.05,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "indep_tvar99",
+   "paper": 10.5,
+   "where": "Table 2",
+   "task9_field": "ret_t99_36 (Independent)",
+   "tol": 0.05,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "m0_cheaper_pct",
+   "paper": 44,
+   "where": "Table 2",
+   "task9_field": "1 - M0 premium / M2 premium",
+   "tol": 0.5,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  },
+  {
+   "id": "combined_ratio_if_m2",
+   "paper": 103,
+   "where": "Table 2",
+   "task9_field": "loss_ratio_if_M2 (M0) + 25",
+   "tol": 0.5,
+   "source_file": "task9_comparison/task9_m0_vs_m2.csv, rows eligibility == 0.02"
+  }
+ ],
+ "text_only": [
+  "USD 55,750 -> 53,600 -> 4,550 -> 2,252 bridge (Sec 4.1): from Darryll's report and task2 summaries, not recomputed in the tool",
+  "USD 3,240 volatility-only premium and USD 4,287-6,803 range (Sec 4.1): show in Method tab as stated figures",
+  "Window shares 37.4% / 8.7% / 4.4% (Sec 4.1 clause): task3_policy_year.csv",
+  "Rebuild within 1.4%, |z| < 2 (Table 5)"
+ ],
+ "task9_checks_note": "m0_cheaper_pct = 100*(1 - premium_M0/premium_M2); combined_ratio_if_m2 = loss_ratio_if_M2 (row M0) + 25 (expense ratio in %). Shares are fractions (0.12 = 12%)."
+}

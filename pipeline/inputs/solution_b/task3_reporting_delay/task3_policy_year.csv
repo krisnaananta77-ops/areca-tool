@@ -1,0 +1,4 @@
+curve,not_filed_at_policy_year_end,filed_after_12m_window,filed_after_24m_window,filed_after_36m_window
+Florida hospitals,0.5059,0.2317,0.0413,0.0138
+Milliman hospitals,0.5965,0.3737,0.0873,0.0445
+Florida all claims,0.6646,0.3594,0.0934,0.0361

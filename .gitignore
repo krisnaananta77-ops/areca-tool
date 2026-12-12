@@ -1,0 +1,11 @@
+node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+__pycache__/
+.pytest_cache/
+# Darryll's model inputs and the Phase 4 zip: never commit
+pipeline/inputs/darryll's files/
+pipeline/task9_out/
+ARECA_sim_inputs.zip
+*.zip

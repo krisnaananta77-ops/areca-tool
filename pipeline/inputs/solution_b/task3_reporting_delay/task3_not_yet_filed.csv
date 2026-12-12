@@ -1,0 +1,11 @@
+curve,basis,0m,6m,12m,24m,36m
+Florida hospitals,after discovery,0.8037,0.4883,0.3430,0.1106,0.0204
+Florida hospitals,after injury (reference),1.0000,0.5297,0.3731,0.1410,0.0227
+Florida hospitals,"after discovery, lowest single year",0.7771,0.4647,0.3193,0.0846,0.0119
+Florida hospitals,"after discovery, highest single year",0.8363,0.5494,0.3874,0.1293,0.0267
+Milliman hospitals,after discovery,0.8291,0.5826,0.4769,0.1878,0.0573
+Milliman hospitals,after injury (reference),1.0000,0.6138,0.5021,0.2828,0.0607
+Florida all claims,after discovery,0.8829,0.6587,0.5015,0.1993,0.0528
+Florida all claims,after injury (reference),1.0000,0.7015,0.5390,0.2448,0.0579
+Florida all claims,"after discovery, lowest single year",0.8741,0.6421,0.4914,0.1790,0.0445
+Florida all claims,"after discovery, highest single year",0.8940,0.6835,0.5139,0.2215,0.0566

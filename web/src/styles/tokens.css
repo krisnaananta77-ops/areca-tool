@@ -1,0 +1,32 @@
+:root {
+  --blue: #2a78d6; --orange: #eb6834; --green: #1baf7a; --ink: #222222; --grid: #e6e6e6; --navy: #1d3f6e; --panel: #f7f8fa;
+  --muted: #5b6068; --line: rgba(34, 34, 34, 0.12); --bg: #ffffff; --ok-ink: #0d6e4d; --ok-bg: #e4f5ed; --chg-bg: #eceef1;
+  --link: #1f5fb0; --focus: #1f5fb0; --radius: 8px; --radius-card: 12px;
+  --font: "Liberation Sans", Arial, Helvetica, sans-serif;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+* { box-sizing: border-box; }
+html { font-size: 15px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); line-height: 1.5; font-variant-numeric: tabular-nums; }
+h1, h2, h3 { margin: 0; font-weight: 600; line-height: 1.25; }
+h1 { font-size: 1.4rem; } h2 { font-size: 1.1rem; } h3 { font-size: 0.95rem; }
+p { margin: 0 0 0.75rem; }
+a { color: var(--link); }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.muted { color: var(--muted); }
+.mono { font-variant-numeric: tabular-nums; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--line); vertical-align: top; }
+th:first-child, td:first-child { text-align: left; }
+th { font-weight: 600; color: var(--muted); font-size: 0.82rem; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 16px; }
+.grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.section { margin-top: 24px; }
+.section > h2 { margin-bottom: 8px; }
+.note { font-size: 0.85rem; color: var(--muted); }
+.btn { border: 1px solid var(--line); background: #fff; border-radius: var(--radius); padding: 8px 12px; cursor: pointer; transition: background-color 150ms var(--ease); }
+.btn:hover { background: var(--chg-bg); }
+.btn.primary { background: var(--navy); color: #fff; border-color: var(--navy); }
+.btn.primary:hover { background: #163258; }

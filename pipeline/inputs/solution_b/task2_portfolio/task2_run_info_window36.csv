@@ -1,0 +1,12 @@
+Item,Value
+paths,100000
+seed,20261209
+hospitals,704
+AI hospitals,499
+AI by vendor,"{'Epic': 219, 'Oracle': 109, 'MEDITECH': 73, 'TruBridge': 38, 'Altera': 14, 'Other': 46}"
+ordinary loss USD M,749.3930217097964
+risk limit USD M,18.734825542744908
+cost per harmful day 18%,740.6085810402357
+cost per harmful day 36%,1481.2171620804713
+runtime s,914.1543855667114
+reporting window months,36
