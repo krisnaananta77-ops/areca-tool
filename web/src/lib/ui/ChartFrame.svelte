@@ -8,7 +8,7 @@
 
 <figure class="fig">
   <div class="kicker">{kicker}</div>
-  <h3>{title}</h3>
+  <h2>{title}</h2>
   {#if legend}<div class="legend">{@render legend()}</div>{/if}
   {#if asTable}
     <div class="table-scroll"><table class="tl"><thead><tr>{#each headers as hd}<th scope="col">{hd}</th>{/each}</tr></thead>
@@ -21,7 +21,7 @@
 
 <style>
   .fig { margin: 0; min-width: 0; }
-  h3 { font-size: var(--fs-15); line-height: 1.3; margin: 4px 0 8px; }
+  h2 { font-size: var(--fs-15); line-height: 1.3; margin: 4px 0 8px; }
   .kicker { font-size: var(--fs-11); }
   svg { width: 100%; height: auto; display: block; font-family: var(--font-sans); font-size: 11px; }
   .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: var(--fs-12); margin-bottom: 8px; color: var(--ink-2); }

@@ -77,7 +77,7 @@
   .layout { display: flex; align-items: flex-start; }
   .rail { flex: 0 0 var(--rail-w); width: var(--rail-w); position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--surface); border-right: 1px solid var(--rule); padding-bottom: 24px; }
   .done { display: none; }
-  main { flex: 1; min-width: 0; padding: 32px 40px 64px; }
+  main { flex: 1; min-width: 0; min-height: 100svh; padding: 32px 40px 64px; }
   .col { max-width: var(--content-max); display: flex; flex-direction: column; gap: 36px; }
   .col:focus { outline: none; }
   footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 20px 28px 28px; border-top: 1px solid var(--rule); font-size: var(--fs-12); color: var(--muted); }

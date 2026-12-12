@@ -8,7 +8,7 @@
 </script>
 
 <div class="ledger">
-  <h3>Build-up</h3>
+  <h2>Build-up</h2>
   <ul>
     {#each rows as r}
       <li><span>{r.label}</span><span class="v">{num(r.v)}</span>{#if !all}<span class="m"><PaperBadge check={r.check} value={r.v} /></span>{/if}</li>
@@ -19,7 +19,7 @@
 </div>
 
 <style>
-  .ledger h3 { font-size: var(--fs-15); margin: 0 0 12px; }
+  .ledger h2 { font-size: var(--fs-15); margin: 0 0 12px; }
   ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
   li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: var(--fs-13); }
   .v { font-family: var(--font-mono); font-variant-numeric: tabular-nums; margin-left: auto; }

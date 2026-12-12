@@ -15,7 +15,8 @@
 
   const idP = $derived(`M2_e${params.e}_c${params.cp}`);
   const idS = (m: string) => `${m}_e${params.e}_c${params.cs}`;
-  $effect(() => { void ensure([idP]).then(() => ensure([idS('M0'), idS('IND'), idS('M2')])); });
+  // The comparison files (about 0.9 MB) load after the first view has painted, so the premium appears sooner.
+  $effect(() => { void ensure([idP]).then(() => new Promise((r) => setTimeout(r, 400))).then(() => ensure([idS('M0'), idS('IND'), idS('M2')])); });
 
   const R = $derived(data.arrays[idP]);
   const meta = $derived(scenario(idP));
