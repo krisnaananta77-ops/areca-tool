@@ -1,0 +1,105 @@
+/* ARECA tool, "Ledger" design tokens.
+ * Drop-in replacement for web/src/styles/tokens.css.
+ * Old variable names (--navy, --panel, --grid, --line, --ok-ink, --ok-bg, --chg-bg, --radius, --radius-card, --font)
+ * are kept and re-pointed so no component breaks while you restyle. Remove an alias only after nothing uses it.
+ * Fonts: install @fontsource/ibm-plex-sans, @fontsource/ibm-plex-mono, @fontsource/ibm-plex-serif and import them in main.ts
+ * (see UI_BLUEPRINT.md section 3.2). Do not load Google Fonts at runtime.
+ */
+:root {
+  /* surfaces and ink */
+  --bg: #f5f5f2;          /* page */
+  --surface: #ffffff;     /* rail, header, input fields, framed blocks */
+  --ink: #15171c;         /* text, primary button, strong rules */
+  --ink-2: #3b4049;       /* secondary text */
+  --muted: #666c77;       /* labels, axis text (4.9:1 on --bg) */
+  --rule: #e3e3de;        /* hairlines */
+  --rule-2: #cfcfc8;      /* input borders, segmented borders */
+  --tint: #f1f5fb;        /* highlighted table column (our model) */
+
+  /* data colours: identical to the paper's figures. Charts only, never UI chrome. */
+  --blue: #2a78d6;
+  --orange: #eb6834;
+  --green: #1baf7a;
+  --paper-navy: #1d3f6e;  /* premium bar in Figure 2 */
+  --series-grey: #a3a8b0; /* M0 */
+  --series-slate: #6f7682;/* Independent, in tool-only charts */
+
+  /* signal: text and 8 px squares only, never fills or pills */
+  --ok: #0e7a4e;
+  --warn: #b4500e;
+
+  /* type */
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --font-serif: "IBM Plex Serif", Georgia, serif;   /* italic maths symbols only */
+  --fs-11: 0.6875rem; --fs-12: 0.75rem; --fs-13: 0.8125rem; --fs-14: 0.875rem; --fs-15: 0.9375rem;
+  --fs-18: 1.125rem; --fs-24: 1.5rem; --fs-30: 1.875rem; --fs-40: 2.5rem;
+
+  /* space (4 px grid), shape, motion */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 20px; --s6: 24px; --s8: 32px; --s10: 40px; --s16: 64px;
+  --r: 2px;
+  --rail-w: 300px;
+  --header-h: 56px;
+  --content-max: 1040px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --t-fast: 120ms;
+  --focus: #2a78d6;
+
+  /* aliases kept for existing components */
+  --navy: var(--ink);
+  --panel: var(--surface);
+  --grid: var(--rule);
+  --line: var(--rule);
+  --ok-ink: var(--ok);
+  --ok-bg: transparent;
+  --chg-bg: #ecece8;
+  --link: var(--ink);
+  --radius: var(--r);
+  --radius-card: var(--r);
+  --font: var(--font-sans);
+}
+
+* { box-sizing: border-box; }
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font-sans); font-size: var(--fs-14); line-height: 1.5;
+  font-feature-settings: "tnum" 1; -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { margin: 0; font-weight: 600; line-height: 1.2; }
+p { margin: 0; }
+a { color: var(--ink); text-underline-offset: 3px; }
+a:hover { color: var(--blue); }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--r); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* utilities used across components */
+.muted { color: var(--muted); }
+.mono, .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.sym { font-family: var(--font-serif); font-style: italic; font-weight: 500; }   /* e, c, k, θ, λ, κ, G */
+.kicker { font-family: var(--font-mono); font-size: var(--fs-12); color: var(--muted); }
+.note { font-size: var(--fs-12); color: var(--muted); line-height: 1.45; }
+
+/* booktabs data table */
+.tl { width: 100%; border-collapse: separate; border-spacing: 0; font-size: var(--fs-13); }
+.tl th, .tl td { padding: 10px 12px; border-bottom: 1px solid var(--rule); text-align: right; vertical-align: baseline; }
+.tl th:first-child, .tl td:first-child { text-align: left; }
+.tl thead th { font-size: var(--fs-12); font-weight: 600; color: var(--ink-2); border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.tl tbody tr:last-child > * { border-bottom: 1.5px solid var(--ink); }
+.tl td { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.tl tbody th { font-weight: 400; }
+.tl .hi { background: var(--tint); font-weight: 600; }
+.table-scroll { overflow-x: auto; }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 36px; padding: 8px 12px; border: 1px solid var(--rule-2);
+  border-radius: var(--r); background: var(--surface); color: var(--ink); font-size: var(--fs-13); text-decoration: none; cursor: pointer;
+  transition: background-color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease); }
+.btn:hover { border-color: var(--ink); color: var(--ink); }
+.btn.primary { background: var(--ink); border-color: var(--ink); color: #fff; }
+.btn.primary:hover { background: #2a2d35; color: #fff; }
+.link-btn { border: 0; background: none; padding: 0; color: var(--ink-2); font-size: var(--fs-12); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+@media (max-width: 900px) { :root { --rail-w: 100%; } }
