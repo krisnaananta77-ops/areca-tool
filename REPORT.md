@@ -4,7 +4,7 @@
 
 - Live tool: https://krisnaananta77-ops.github.io/areca-tool/ (GitHub Pages via Actions)
 - Repo: https://github.com/krisnaananta77-ops/areca-tool · Commit deployed: `fe44348` · 12 Dec 2026
-- UI redesigned 12 Dec 2026: see `docs/redesign/REPORT_REDESIGN.md`
+- UI: one-page story layout since 13 Dec 2026 (the 12 Dec tab redesign in `docs/redesign/` is superseded)
 
 ## 2. Status by phase
 
@@ -13,7 +13,7 @@
 | 0 Repo + Pages + URL | done | Public repo, CI test and deploy green. |
 | 1 Data pipeline | done | 18 scenario files, `curves.json`, attack days, manifest with sha-256. `export_task9.py` reproduces the shipped `task9_m0_vs_m2.csv` byte for byte. |
 | 2 Domain code (TypeScript) | done | Same conventions as `reference_calc.py`. Every golden check has a test. |
-| 3 User interface | done | 4 tabs (Pricing, Reserving, Reinsurance, Method), 5 charts with "Show as table", URL state, reset, copy link. Redesigned 12 Dec. |
+| 3 User interface | done | One scrolling page (Price, Reserve, Reinsure), 5 animated charts, input dock + Assumptions sheet, URL state, reset. Replaced the tab layout on 13 Dec. That change removed the Method tab, the footer disclaimer and the paper link. |
 | 4 c = 1.11 / 1.25 (optional) | **not done** | Needs a 15 minute rerun of task2. Not started. |
 | 5 QA | partly | Desktop and mobile smoke tests pass. Not tested on a real phone or Safari. |
 
